@@ -9,11 +9,9 @@ This project is unofficial and is not affiliated with, endorsed by, sponsored by
 
 ## Project Status
 
-Beta / Upstream development paused
+Beta / Upstream Development Discontinued
 
-This original upstream theme project is currently on hold.
-No further original development or regular maintenance should be expected from the original author for the time being.
-Existing and future forks are independent and may continue development separately.
+Active development and maintenance of this original upstream theme project have been permanently discontinued. No further updates, bug fixes, or official support are to be expected from the original author. Existing and future forks are independent and may continue development separately.
 
 Community contributions, improvements, and forks are (still) welcome.
 Unless stated otherwise, original project material released under CC0 may be copied, modified, adapted, and reused freely.
